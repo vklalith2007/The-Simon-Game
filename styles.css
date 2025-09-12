@@ -1,0 +1,131 @@
+@media (max-width: 576px) {
+  h1 { font-size: 1rem; }
+  h2 { font-size: 0.8rem; }
+
+  .btn {
+    height: 70px;
+    width: 70px;
+    border: 6px solid black;
+  }
+
+  .container {
+    gap: 8px;
+  }
+}
+
+/* 💻 Medium screens (≥ 768px) */
+@media (min-width: 768px) {
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1rem; }
+
+  .btn {
+    height: 120px;
+    width: 120px;
+    border: 10px solid black;
+  }
+
+  .container {
+    gap: 15px;
+  }
+}
+
+/* 🖥️ Large screens (≥ 1200px) */
+@media (min-width: 1200px) {
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.2rem; }
+
+  .btn {
+    height: 140px;
+    width: 140px;
+    border: 12px solid black;
+  }
+
+  .container {
+    gap: 18px;
+  }
+}
+body {
+  text-align: center;
+  background-color: #011F3F;
+}
+#progress-container {
+  width: 80%;
+  height: 20px;
+  background-color: #333;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+#progress-bar {
+  width: 0%;
+  height: 100%;
+  background-color: #4caf50;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+
+#level-title {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1.5rem;
+  margin:  2%;
+  color: #FEF2BF;
+}
+#high-score{
+   font-family: 'Press Start 2P', cursive;
+  font-size: 1.5rem;
+  margin:  2%;
+  color: #FEF2BF;
+}
+
+.container {
+  display: block;
+  width: 50%;
+  margin: auto;
+
+}
+
+.btn {
+  margin: 15px;
+  display: inline-block;
+  height: 150px;
+  width: 150px;
+  border: 10px solid black;
+  border-radius: 20%;
+}
+
+.game-over {
+  background-color: red;
+  opacity: 0.8;
+}
+
+.red {
+  background-color: red;
+}
+.black {
+  background-color: black;
+}
+.pink {
+  background-color: pink;
+}
+
+.green {
+  background-color: green;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.purple { background-color: purple; }
+.orange { background-color: orange;  }
+
+
+.pressed {
+  box-shadow: 0 0 20px white;
+  background-color: grey;
+}
