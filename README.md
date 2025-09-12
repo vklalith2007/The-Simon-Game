@@ -41,9 +41,11 @@ The goal is simple:
 - 🧠 **Logic:** JavaScript, jQuery  
 - 🎉 **Extras:** Canvas-Confetti for celebration effects
 
-- ## 📸 Screenshot 2
+- ## 📸 Screenshot 1
 ![SimonGamePic1](https://github.com/vklalith2007/The-Simon-Game-task/blob/main/SimonGamePic1.png)
-## 📸 Screenshot 1
+## 📸 Screenshot 2
 ![SimonGamePic2](https://github.com/vklalith2007/The-Simon-Game-task/blob/main/SimonGamePic2.png)
+## 📸 Screenshot 3
+![SimonGamePic2](https://github.com/vklalith2007/The-Simon-Game-task/blob/main/SimonGamePic3.png)
 
 
