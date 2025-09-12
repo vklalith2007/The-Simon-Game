@@ -39,6 +39,11 @@ The goal is simple:
 
 - ⚡ **Frontend:** HTML5, CSS3, Bootstrap 5  
 - 🧠 **Logic:** JavaScript, jQuery  
-- 🎉 **Extras:** Canvas-Confetti for celebration effects  
+- 🎉 **Extras:** Canvas-Confetti for celebration effects
+
+- ## 📸 Screenshot 2
+![SimonGamePic1](https://github.com/vklalith2007/Profile-task/blob/main/Profile%20screenshot.png)
+## 📸 Screenshot 1
+![SimonGamePic2](https://github.com/vklalith2007/Profile-task/blob/main/Profile%20screenshot.png)
 
 
