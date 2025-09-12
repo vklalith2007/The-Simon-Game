@@ -41,8 +41,4 @@ The goal is simple:
 - 🧠 **Logic:** JavaScript, jQuery  
 - 🎉 **Extras:** Canvas-Confetti for celebration effects  
 
----
-
-## 📂 Project Structure  
-
 
