@@ -42,8 +42,8 @@ The goal is simple:
 - 🎉 **Extras:** Canvas-Confetti for celebration effects
 
 - ## 📸 Screenshot 2
-![SimonGamePic1](https://github.com/vklalith2007/Profile-task/blob/main/Profile%20screenshot.png)
+![SimonGamePic1](https://github.com/vklalith2007/The-Simon-Game-task/blob/main/SimonGamePic1.png)
 ## 📸 Screenshot 1
-![SimonGamePic2](https://github.com/vklalith2007/Profile-task/blob/main/Profile%20screenshot.png)
+![SimonGamePic2](https://github.com/vklalith2007/The-Simon-Game-task/blob/main/SimonGamePic2.png)
 
 
